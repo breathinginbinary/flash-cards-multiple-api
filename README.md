@@ -8,6 +8,7 @@ Flash Cards Multiple is an application for building flash cards that hold **mult
 - anything where several associated combinations are easier to learn side by side.
 
 > **Status:** this project is under active development and is not a finished product. Features and behaviour may change.
+> This application is an experiment in AI-assisted development. I built it with Claude Code to see where it helps and where it fails, so it is still under development and may change.
 
 This repository is the ASP.NET Core Web API (.NET 10, EF Core with SQLite) behind the Angular front end in `flash-card-multiple`. It provides user registration and login (JWT) and the endpoints for creating, reading, updating and deleting each user's card series.
 
